@@ -13,11 +13,11 @@ The workshop is divided into the following sections:
 
 Step | Description
 --- | ---
-[Setup](</.instructions/1. setup.md>) | Instructions for installing the GitHub Copilot VS Code extension and joining the GitHub Copilot trial.
-[Core Exercises](</.instructions/2. core exercises.md>) | Instructions for getting started with GitHub Copilot.
-[Terraform Challenge](</.instructions/3. terraform challenge.md>) | Terraform challenge exercises for participants to complete.
-[Github Actions Challenge](</.instructions/4. github actions challenge.md>) | GitHub Actions challenge exercises for participants to complete.
-[Additional Resources](</.instructions/4. additional resources.md>) | Additional resources for participants to explore after the workshop.
+[Setup](<.instructions/1. setup.md>) | Instructions for installing the GitHub Copilot VS Code extension and joining the GitHub Copilot trial.
+[Core Exercises](<.instructions/2. core exercises.md>) | Instructions for getting started with GitHub Copilot.
+[Terraform Challenge](<.instructions/3. terraform challenge.md>) | Terraform challenge exercises for participants to complete.
+[Github Actions Challenge](<.instructions/4. github actions challenge.md>) | GitHub Actions challenge exercises for participants to complete.
+[Additional Resources](<.instructions/5. additional resources.md>) | Additional resources for participants to explore after the workshop.
 
 
 ## Project Structure
